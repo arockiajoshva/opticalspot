@@ -1,0 +1,17 @@
+OPTICAL SPOT   /   Windows quick start
+
+1. Extract the whole ZIP to a writable folder. Node.js 22.17.1 was available on the original PC. Use that version or a compatible newer release with node:sqlite.
+2. Double-click Start Optical Spot.cmd. Keep its console open. If the browser does not open, copy the entire private staff link printed in the console. A fresh key is generated each start.
+3. Choose Open shop in the sidebar for the customer website at http://127.0.0.1:4876/. Only this PC can access it. Use a separate browser profile for customers. Never share the staff link or leave the staff browser or console accessible to customers.
+4. Use Settings to enter branch, address and contact details. Replace example items and stock in Inventory. Hide unused samples and set their stock to zero. For a real product image place a JPG in photos named after its SKU, such as OS-101.jpg. Use letters, numbers, underscores or hyphens for photo SKUs. Refresh the shop.
+5. Prices are INR, with zero tax initially. If appropriate, enter a rate for each item and select the inclusive tax mode. Discounts are rupee amounts spread proportionally over the sale before extracting tax. Confirm tax treatment, numbering and invoice fields with your accountant before issuing real bills.
+
+COUNTER
+Customers > Add customer > Prescription saves an exam and opens the printable slip. Visit logs can lead directly to a sale. Start with the customer before adding products. Creating a customer during sale entry resets the draft.
+New sale > Invoice is an immediate sale. Order starts a lab job. Service starts a service ticket. Add each frame, lens pair or service as a separate line. Set paid in full or enter the advance. Payment methods record payments collected separately.
+Orders > Open shows the outstanding balance. Record payments, print copies and move through Lab, QC, Ready and Delivered. Use Ready without lab for pickup. Delivered sales appear in Invoices. Print / Save PDF opens the browser print dialog. Choose Save as PDF to create a file.
+Website orders reserve stock at checkout. Use Refresh on the staff side to see new orders. Website contact details stay on the order and do not create a clinical profile. Unpaid, undelivered orders can be cancelled to release stock. There is no refund or credit-note workflow.
+
+OPERATIONS
+Press Ctrl+C to stop. The local spot.sqlite file beside the launcher holds the business data. With the server stopped, back up that file and photos to secure storage. Restore with the server stopped. Do not overwrite a live database when updating the software.
+This is a single-PC starter application. Test with fictional data first. The database is not encrypted by the application. Restrict Windows access and arrange appropriate privacy safeguards, backup and recovery testing before storing patient information. No separate staff accounts, audit trail, online payment gateway, public hosting, shipping, automatic messaging or automatic tax filing are included. Do not expose this server directly to the internet.
